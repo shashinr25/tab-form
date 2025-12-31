@@ -1,0 +1,40 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.heading-container {
+  display: flex;
+  flex-direction: row;
+  /* gap: 2px; */
+}
+
+.heading {
+  border: 1px solid black;
+  padding: 5px;
+  width: 100px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tab-body {
+  border: 1px solid black;
+  min-height: 400px;
+  padding: 20px;
+  /* display: flex; */
+}
+.tab-content {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: start; */
+  align-items: start;
+  align-content: start;
+  gap: 20px;
+  label {
+    display: inline-flex;
+    width: 100px;
+  }
+}
+.error-field {
+  color: red;
+}
